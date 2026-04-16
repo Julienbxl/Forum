@@ -24,7 +24,7 @@ Forum is an on-chain voting protocol powered by [Self Protocol](https://self.xyz
 | Eligible | EU 27 passport holders |
 | Options | YES / NO / ABSTAIN |
 
-👉 **[Vote here](https://julienbxl.github.io/forum)**
+👉 **[Vote here](https://julienbxl.github.io/Forum/)**
 
 ## Privacy Model
 
