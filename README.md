@@ -2,9 +2,9 @@
 
 > One person. One vote. No wallet. No gas. No server.
 
-Forum is an on-chain voting protocol powered by [Self Protocol](https://self.xyz). It combines **ZK proof of humanity** with **on-chain transparency** — voter identity is anonymous, vote choices are public and verifiable by anyone.
-
 ## 🗳️ Live Elections — Celo Sepolia Testnet
+
+⚠️ Testnet only — requires Self Dev Passport (mock). Real passports work on mainnet.
 
 ### 🇺🇸 Election 1 — US Passport Holders Only
 **"Should the United States close its military bases in Europe?"**
@@ -101,15 +101,6 @@ forge script script/Deploy.s.sol \
   --broadcast \
   -vvv
 ```
-
-## Provable Anonymity Matters
-
-- **Verified identity** — your passport chip proves you are who you say you are, cryptographically
-- **Anonymous choice** — your vote is on-chain, but nobody can link it to you
-
-> *"The most important questions in a society should be answered by its people — provably, anonymously, and without permission."*
-
-Long-term vision: a fully decentralized stack — Arweave for permanent censorship-resistant storage, Tor for anonymous access, and distributed ZK compute nodes — where every node simultaneously serves the network, stores the history, and proves the math.
 
 ## Tech Stack
 
